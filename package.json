@@ -1,0 +1,8 @@
+{
+  "name": "komsiyo-ordering-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev": "vercel dev", "deploy": "vercel --prod"},
+  "dependencies": {},
+  "devDependencies": {"vercel": "^39.2.2"}
+}
